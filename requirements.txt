@@ -18,3 +18,4 @@ tzdata==2026.6
 Werkzeug==3.1.9
 python-dotenv>=1.0.0
 apify-client>=1.0.0
+gunicorn>=23.0.0
