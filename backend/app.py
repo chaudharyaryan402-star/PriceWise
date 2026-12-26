@@ -15,6 +15,16 @@ from backend.price_history import get_price_history
 app = Flask(__name__)
 CORS(app)
 
+CORS(
+    app,
+    resources={
+        r"/api/*": {
+            "origins": [
+                "https://pricewiseintelligence.vercel.app"
+            ]
+        }
+    }
+)
 
 # ==========================================
 # PROJECT PATHS
