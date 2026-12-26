@@ -1,0 +1,29 @@
+{
+    "model_type": "Linear Regression",
+    "features": [
+        "discount",
+        "rating",
+        "days_since_start",
+        "product_name_HP Laptop",
+        "product_name_Samsung Galaxy S24",
+        "seller_Amazon",
+        "seller_Flipkart"
+    ],
+    "intercept": 3051.592715049579,
+    "coefficients": [
+        124.52187019550684,
+        9476.418362699256,
+        -855.9349468081908,
+        20065.218444055372,
+        -17013.62572900578,
+        624.5410529216401,
+        2427.0516621279453
+    ],
+    "training_rows": 32,
+    "test_rows": 8,
+    "metrics": {
+        "mae": 257.96414063281645,
+        "rmse": 359.26606219845814,
+        "r2": 0.9995610200677209
+    }
+}

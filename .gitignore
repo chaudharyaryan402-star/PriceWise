@@ -1,0 +1,49 @@
+.env
+.venv/
+__pycache__/
+# =========================
+# PYTHON VIRTUAL ENVIRONMENTS
+# =========================
+.venv/
+.venv*/
+venv/
+venv*/
+**/venv/
+**/venv*/
+**/.venv/
+**/.venv*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# =========================
+# ENVIRONMENT VARIABLES
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# NODE.JS
+# =========================
+node_modules/
+**/node_modules/
+dist/
+build/
+
+# =========================
+# COLAB DOWNLOADED HTML EXPORTS
+# =========================
+ml/*_files/
+ml/*.html
+
+# =========================
+# LOGS AND IDE
+# =========================
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+

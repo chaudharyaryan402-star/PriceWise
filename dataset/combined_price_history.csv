@@ -1,0 +1,57 @@
+date,checked_at,product_name,seller,price,discount,rating,source
+2026-01-01,,hp laptop,amazon,64999.0,5,4.3,historical_csv
+2026-01-01,,hp laptop,flipkart,65999.0,3,4.2,historical_csv
+2026-01-02,,hp laptop,amazon,64499.0,6,4.3,historical_csv
+2026-01-02,,hp laptop,flipkart,65499.0,4,4.2,historical_csv
+2026-01-03,,hp laptop,amazon,63999.0,7,4.3,historical_csv
+2026-01-03,,hp laptop,flipkart,64999.0,5,4.2,historical_csv
+2026-01-04,,hp laptop,amazon,62999.0,8,4.3,historical_csv
+2026-01-04,,hp laptop,flipkart,63999.0,7,4.2,historical_csv
+2026-01-05,,hp laptop,amazon,61999.0,10,4.3,historical_csv
+2026-01-05,,hp laptop,flipkart,62999.0,9,4.2,historical_csv
+2026-01-06,,hp laptop,amazon,60999.0,12,4.3,historical_csv
+2026-01-06,,hp laptop,flipkart,61999.0,10,4.2,historical_csv
+2026-01-07,,hp laptop,amazon,60499.0,13,4.3,historical_csv
+2026-01-07,,hp laptop,flipkart,61499.0,11,4.2,historical_csv
+2026-01-08,,hp laptop,amazon,59999.0,14,4.3,historical_csv
+2026-01-08,,hp laptop,flipkart,60999.0,12,4.2,historical_csv
+2026-01-09,,hp laptop,amazon,59499.0,15,4.3,historical_csv
+2026-01-09,,hp laptop,flipkart,60499.0,13,4.2,historical_csv
+2026-01-10,,hp laptop,amazon,58999.0,16,4.3,historical_csv
+2026-01-10,,hp laptop,flipkart,59999.0,14,4.2,historical_csv
+2026-12-25,2026-12-25T12:52:19.119864+00:00,iphone 14,flipkart,64900.0,,,live_database
+2026-12-25,2026-12-25T12:52:19.119864+00:00,iphone 14,flipkart,89900.0,,,live_database
+2026-12-25,2026-12-25T12:54:26.007860+00:00,iphone 15,flipkart,69999.0,,,live_database
+2026-12-25,2026-12-25T09:04:22.266644+00:00,iphone 16,amazon,71999.0,,,live_database
+2026-12-25,2026-12-25T09:08:11.748955+00:00,iphone 16,amazon,71999.0,,,live_database
+2026-12-25,2026-12-25T09:11:06.233061+00:00,iphone 17,flipkart,89100.0,,,live_database
+2026-12-25,2026-12-25T09:11:06.233061+00:00,iphone 17,flipkart,114100.0,,,live_database
+2026-12-25,2026-12-25T13:01:02.185439+00:00,iphone 17,flipkart,89100.0,,,live_database
+2026-12-25,2026-12-25T13:01:02.185439+00:00,iphone 17,flipkart,114100.0,,,live_database
+2026-12-25,2026-12-25T09:05:07.935737+00:00,lg 1.5 ton 5 star ac,flipkart,42690.0,,,live_database
+2026-01-01,,samsung galaxy s24,amazon,29999.0,5,4.5,historical_csv
+2026-01-01,,samsung galaxy s24,flipkart,30499.0,4,4.4,historical_csv
+2026-01-02,,samsung galaxy s24,amazon,29499.0,7,4.5,historical_csv
+2026-01-02,,samsung galaxy s24,flipkart,29999.0,6,4.4,historical_csv
+2026-01-03,,samsung galaxy s24,amazon,28999.0,9,4.5,historical_csv
+2026-01-03,,samsung galaxy s24,flipkart,29499.0,8,4.4,historical_csv
+2026-01-04,,samsung galaxy s24,amazon,27999.0,12,4.5,historical_csv
+2026-01-04,,samsung galaxy s24,flipkart,28499.0,11,4.4,historical_csv
+2026-01-05,,samsung galaxy s24,amazon,27499.0,14,4.5,historical_csv
+2026-01-05,,samsung galaxy s24,flipkart,27999.0,13,4.4,historical_csv
+2026-01-06,,samsung galaxy s24,amazon,26999.0,16,4.5,historical_csv
+2026-01-06,,samsung galaxy s24,flipkart,27499.0,15,4.4,historical_csv
+2026-01-07,,samsung galaxy s24,amazon,26499.0,18,4.5,historical_csv
+2026-01-07,,samsung galaxy s24,flipkart,26999.0,17,4.4,historical_csv
+2026-01-08,,samsung galaxy s24,amazon,25999.0,20,4.5,historical_csv
+2026-01-08,,samsung galaxy s24,flipkart,26499.0,19,4.4,historical_csv
+2026-01-09,,samsung galaxy s24,amazon,25499.0,22,4.5,historical_csv
+2026-01-09,,samsung galaxy s24,flipkart,25999.0,21,4.4,historical_csv
+2026-01-10,,samsung galaxy s24,amazon,24999.0,24,4.5,historical_csv
+2026-01-10,,samsung galaxy s24,flipkart,25499.0,23,4.4,historical_csv
+2026-12-25,2026-12-25T13:03:39.159417+00:00,samsung galaxy s24,amazon,56999.0,,,live_database
+2026-12-25,2026-12-25T13:03:39.159417+00:00,samsung galaxy s24,amazon,59999.0,,,live_database
+2026-12-25,2026-12-25T13:50:41.198207+00:00,samsung galaxy s24,amazon,56999.0,,,live_database
+2026-12-25,2026-12-25T13:50:41.198207+00:00,samsung galaxy s24,amazon,59999.0,,,live_database
+2026-12-25,2026-12-25T13:03:39.159417+00:00,samsung galaxy s24,flipkart,49999.0,,,live_database
+2026-12-25,2026-12-25T13:50:41.198207+00:00,samsung galaxy s24,flipkart,49999.0,,,live_database

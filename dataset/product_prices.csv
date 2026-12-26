@@ -1,0 +1,41 @@
+date,product_name,seller,price,discount,rating
+2026-01-01,Samsung Galaxy S24,Amazon,29999,5,4.5
+2026-01-02,Samsung Galaxy S24,Amazon,29499,7,4.5
+2026-01-03,Samsung Galaxy S24,Amazon,28999,9,4.5
+2026-01-04,Samsung Galaxy S24,Amazon,27999,12,4.5
+2026-01-05,Samsung Galaxy S24,Amazon,27499,14,4.5
+2026-01-06,Samsung Galaxy S24,Amazon,26999,16,4.5
+2026-01-07,Samsung Galaxy S24,Amazon,26499,18,4.5
+2026-01-08,Samsung Galaxy S24,Amazon,25999,20,4.5
+2026-01-09,Samsung Galaxy S24,Amazon,25499,22,4.5
+2026-01-10,Samsung Galaxy S24,Amazon,24999,24,4.5
+2026-01-01,Samsung Galaxy S24,Flipkart,30499,4,4.4
+2026-01-02,Samsung Galaxy S24,Flipkart,29999,6,4.4
+2026-01-03,Samsung Galaxy S24,Flipkart,29499,8,4.4
+2026-01-04,Samsung Galaxy S24,Flipkart,28499,11,4.4
+2026-01-05,Samsung Galaxy S24,Flipkart,27999,13,4.4
+2026-01-06,Samsung Galaxy S24,Flipkart,27499,15,4.4
+2026-01-07,Samsung Galaxy S24,Flipkart,26999,17,4.4
+2026-01-08,Samsung Galaxy S24,Flipkart,26499,19,4.4
+2026-01-09,Samsung Galaxy S24,Flipkart,25999,21,4.4
+2026-01-10,Samsung Galaxy S24,Flipkart,25499,23,4.4
+2026-01-01,HP Laptop,Amazon,64999,5,4.3
+2026-01-02,HP Laptop,Amazon,64499,6,4.3
+2026-01-03,HP Laptop,Amazon,63999,7,4.3
+2026-01-04,HP Laptop,Amazon,62999,8,4.3
+2026-01-05,HP Laptop,Amazon,61999,10,4.3
+2026-01-06,HP Laptop,Amazon,60999,12,4.3
+2026-01-07,HP Laptop,Amazon,60499,13,4.3
+2026-01-08,HP Laptop,Amazon,59999,14,4.3
+2026-01-09,HP Laptop,Amazon,59499,15,4.3
+2026-01-10,HP Laptop,Amazon,58999,16,4.3
+2026-01-01,HP Laptop,Flipkart,65999,3,4.2
+2026-01-02,HP Laptop,Flipkart,65499,4,4.2
+2026-01-03,HP Laptop,Flipkart,64999,5,4.2
+2026-01-04,HP Laptop,Flipkart,63999,7,4.2
+2026-01-05,HP Laptop,Flipkart,62999,9,4.2
+2026-01-06,HP Laptop,Flipkart,61999,10,4.2
+2026-01-07,HP Laptop,Flipkart,61499,11,4.2
+2026-01-08,HP Laptop,Flipkart,60999,12,4.2
+2026-01-09,HP Laptop,Flipkart,60499,13,4.2
+2026-01-10,HP Laptop,Flipkart,59999,14,4.2
