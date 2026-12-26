@@ -20,10 +20,9 @@ import {
 
 import "./App.css";
 
-const API = (
-  import.meta.env.VITE_API_URL ||
-  "http://127.0.0.1:5000"
-).replace(/\/$/, "");
+const API = import.meta.env.DEV
+  ? "http://127.0.0.1:5000"
+  : "https://pricewise-intelligence.onrender.com";
 
 function App() {
   const [product, setProduct] = useState("Samsung Galaxy S24");
